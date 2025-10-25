@@ -12,13 +12,13 @@
   "categories": ["productivity"],
   "icons": [
     {
-      "src": "https://github.com/drkarthikreddy/relvet-pwa/blob/main/relvet192.png",
+      "src": "https://drkarthikreddy.github.io/relvet-pwa/relvet192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "https://github.com/drkarthikreddy/relvet-pwa/blob/main/relvet.png",
+      "src": "https://drkarthikreddy.github.io/relvet-pwa/relvet.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
